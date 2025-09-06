@@ -1,0 +1,98 @@
+.Properties {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   padding: 50px 10px;
+}
+
+.Properties .container > h3 {
+  background-color: var(--misty-rose);
+  color: var(--orange-soda);
+  padding: 5px 15px;
+  border-radius: 20px;
+  width: fit-content;
+  margin: auto;
+}
+.Properties .container > h1 {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  margin: 10px 0 30px;
+}
+.Properties .container .all-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+.Properties .container .all-cards .card {
+  box-shadow: 0 0 10px #ddd;
+}
+.Properties .container .all-cards .card .card-image {
+  width: 100%;
+  overflow: hidden;
+}
+.Properties .container .all-cards .card .card-image img {
+  width: 100%;
+  transition: 0.3s;
+}
+.Properties .container .all-cards .card:hover .card-image img {
+  transform: scale(1.1);
+}
+.Properties .container .all-cards .card .card-text {
+  padding: 20px;
+}
+.Properties .container .all-cards .card .card-text .price {
+  color: var(--orange-soda);
+}
+.Properties .container .all-cards .card .card-text .price span {
+  font-size: 30px;
+  font-weight: 500;
+}
+.Properties .container .all-cards .card .card-text h2 {
+  font-size: 25px;
+  font-weight: 500;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.Properties .container .all-cards .card .card-text h2:hover {
+  color: var(--orange-soda);
+}
+.Properties .container .all-cards .card .card-text p {
+  color: var(--raisin-gray);
+  margin-top: 5px;
+}
+.Properties .container .all-cards .card .card-text ul {
+  display: flex;
+  align-items: center;
+  color: var(--raisin-gray);
+  margin-top: 10px;
+}
+.Properties .container .all-cards .card .card-text ul span:first-of-type {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.Properties .container .all-cards .card .card-text ul li {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.Properties .container .all-cards .card .card-text ul li span:first-of-type {
+  font-size: 18px;
+}
+.Properties .container .all-cards .card .card-text ul li:first-of-type {
+  padding-left: 0;
+}
+.Properties .container .all-cards .card .card-text ul li:not(:last-of-type) {
+  border-right: 1px solid var(--raisin-gray);
+}
+@media (max-width: 768px) {
+  .Properties {
+    padding: 20px 10px;
+  }
+  .Properties .container > h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+  }
+}

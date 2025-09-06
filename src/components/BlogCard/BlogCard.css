@@ -1,0 +1,62 @@
+.BlogCard {
+  box-shadow: 0 0 10px #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.BlogCard .card-image {
+  width: 100%;
+}
+.BlogCard .card-image img {
+  width: 100%;
+}
+.BlogCard .card-text {
+  padding: 20px;
+}
+.BlogCard .card-text .admin-info {
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.BlogCard .card-text .admin-info .name {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--raisin-black-2);
+}
+.BlogCard .card-text h1.design-name {
+  font-size: 25px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.BlogCard .card-text h1.design-name:hover {
+  color: var(--orange-soda);
+}
+.BlogCard .card-text .admin-info .name svg {
+  color: var(--orange-soda);
+}
+.BlogCard .card-text .row-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+}
+.BlogCard .card-text .row-div .date {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.BlogCard .card-text .row-div .date svg {
+  color: var(--orange-soda);
+}
+.BlogCard .card-text .row-div a.read-more {
+  color: var(--raisin-black-2);
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.BlogCard .card-text .row-div a.read-more:hover {
+  color: var(--orange-soda);
+}

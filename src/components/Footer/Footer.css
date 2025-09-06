@@ -1,0 +1,75 @@
+.Footer {
+  background-color: var(--prussian-blue);
+  color: white;
+  padding: 40px 0;
+}
+.Footer .container {
+  display: grid;
+  grid-template-columns: 1fr 200px 200px 200px;
+  gap: 40px;
+}
+.Footer .container .column-1 {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  row-gap: 18px;
+}
+.Footer .container .column-1 p {
+  max-width: 500px;
+}
+.Footer .container .column-1 ul li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  line-height: 1.9;
+}
+.Footer .container .column-1 .social {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.Footer .container .column-1 .social span {
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.Footer .container .column-1 .social span:hover {
+  color: var(--orange-soda);
+}
+.Footer .container .column-2 h3,
+.Footer .container .column-3 h3,
+.Footer .container .column-4 h3 {
+  font-size: 30px;
+  font-weight: 500;
+}
+.Footer .container .column-2 ul,
+.Footer .container .column-3 ul,
+.Footer .container .column-4 ul {
+  padding-left: 10px;
+}
+.Footer .container .column-2 ul li,
+.Footer .container .column-3 ul li,
+.Footer .container .column-4 ul li {
+  line-height: 2;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.Footer .container .column-2 ul li:hover,
+.Footer .container .column-3 ul li:hover,
+.Footer .container .column-4 ul li:hover {
+  color: var(--orange-soda);
+}
+@media (max-width: 992px) {
+  .Footer {
+    padding: 30px 10px;
+  }
+  .Footer .container {
+    grid-template-columns: 1fr 250px;
+  }
+}
+@media (max-width: 768px) {
+  .Footer .container {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    row-gap: 20px;
+  }
+}

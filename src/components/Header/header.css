@@ -1,0 +1,190 @@
+/*
+######## * ########
+##### Top Bar #####
+######## * ########
+*/
+.TopBar {
+  background-color: var(--prussian-blue);
+  color: white;
+  padding: 10px 0;
+}
+.TopBar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.TopBar .container > div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.TopBar .container .contact > div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.TopBar .container .contact span svg {
+  color: var(--orange-soda);
+}
+.TopBar .container .contact a {
+  display: block;
+  position: relative;
+  padding-bottom: 2px;
+  transition: 0.5s;
+}
+.TopBar .container .contact a:hover {
+  color: var(--orange-soda);
+}
+.TopBar .container .contact a::before,
+.TopBar .container .contact a::after {
+  position: absolute;
+  bottom: 0;
+  content: "";
+  width: 0;
+  height: 1px;
+  background-color: var(--orange-soda);
+  transition: 0.5s;
+}
+.TopBar .container .contact a:hover::before,
+.TopBar .container .contact a:hover::after {
+  width: 50%;
+}
+.TopBar .container .contact a::before {
+  left: 0;
+}
+.TopBar .container .contact a::after {
+  right: 0;
+}
+.TopBar .container .rightLinks .social {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.TopBar .container .rightLinks .social a {
+  transition: 0.3s;
+}
+.TopBar .container .rightLinks .social a:hover {
+  color: var(--orange-soda);
+}
+.TopBar .container .rightLinks .headerBtn a {
+  background-color: var(--orange-soda);
+  font-weight: 600;
+  padding: 8px 15px;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+.TopBar .container .rightLinks .headerBtn a:hover {
+  color: var(--orange-soda);
+  background-color: white;
+  /* border: 1px solid var(--orange-soda); */
+}
+
+/* 
+######## * ########
+#### Bar Icon #####
+######## * ########
+*/
+.BarIcon {
+  cursor: pointer;
+  display: flex;
+  display: none;
+  align-items: end;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+.BarIcon span {
+  width: 20px;
+  height: 2.5px;
+  border-radius: 5px;
+  background-color: black;
+}
+.BarIcon.active span:nth-child(2) {
+  width: 10px;
+}
+/* 
+####### * #######
+#### Navbar #####
+####### * #######
+*/
+.navbar {
+  background-color: white;
+  padding: 15px;
+}
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar .container img {
+  width: 180px;
+}
+.navbar .container nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.navbar .container nav ul li {
+  font-weight: 500;
+  cursor: pointer;
+  color: var(--raisin-black-2);
+  transition: 0.3s;
+}
+.navbar .container nav ul li:hover {
+  color: var(--orange-soda);
+}
+
+/* 
+########## * ##########
+#### small screen #####
+########## * ##########
+*/
+@media (max-width: 768px) {
+  .TopBar .container {
+    row-gap: 20px;
+  }
+  .TopBar .container .leftLins {
+    width: 100%;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+  }
+  .TopBar .container .rightLinks {
+    display: none;
+  }
+  .BarIcon {
+    display: flex;
+  }
+  .navbar .container nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    width: 200px;
+    opacity: 0;
+    transition: 1s;
+    border: 1px solid #aaa;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+    z-index: 1000;
+    background-color: white;
+
+    padding: 10px 20px;
+  }
+  .navbar {
+    position: relative;
+  }
+  .navbar .container nav.active {
+    display: block;
+    right: 0;
+    opacity: 1;
+  }
+  .navbar .container nav.active ul {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    row-gap: 15px;
+  }
+}

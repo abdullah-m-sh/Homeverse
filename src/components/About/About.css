@@ -1,0 +1,120 @@
+.About {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+}
+.About .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.About .container .image {
+  width: 500px;
+}
+.About .container .image img {
+  width: 100%;
+}
+.About .container .about-text {
+  max-width: 600px;
+}
+.About .container .about-text h3 {
+  color: var(--orange-soda);
+  width: fit-content;
+  padding: 5px 20px;
+  border-radius: 18px;
+  background-color: var(--seashell);
+}
+.About .container .about-text h1 {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+.About .container .about-text p:first-of-type {
+  color: var(--raisin-gray);
+  margin-bottom: 10px;
+}
+.About .container .about-text ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 10px;
+}
+.About .container .about-text ul li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--raisin-gray);
+}
+.About .container .about-text ul li .icon {
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px;
+  border-radius: 50%;
+  color: var(--orange-soda);
+  background-color: var(--seashell);
+}
+.About .container .about-text p:last-of-type {
+  color: var(--raisin-gray);
+  border-left: 2px solid var(--orange-soda);
+  padding: 5px 20px;
+  background-color: var(--seashell);
+}
+
+.About .container .about-text button {
+  padding: 15px 20px;
+  background-color: var(--orange-soda);
+  color: white;
+  margin-top: 20px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+.About .container .about-text button::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: -100%;
+  background-color: white;
+  z-index: -1;
+  transition: 0.3s;
+}
+.About .container .about-text button:hover {
+  border: 1px solid black;
+  color: black;
+}
+.About .container .about-text button:hover:before {
+  left: 0;
+}
+
+@media (max-width: 768px) {
+  .About .container {
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 20px;
+  }
+  .About .container .image {
+    width: 350px;
+  }
+  .About .container .about-text h3 {
+    font-size: 14px;
+  }
+  .About .container .about-text h1 {
+    font-size: 40px;
+    line-height: 1.5;
+  }
+  .About .container .about-text ul {
+    grid-template-columns: 1fr;
+    margin: 10px 0 20px;
+  }
+}

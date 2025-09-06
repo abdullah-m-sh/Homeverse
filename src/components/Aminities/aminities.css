@@ -1,0 +1,77 @@
+.Aminities {
+  min-height: 100vh;
+  background-color: var(--alice-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 10px;
+}
+.Aminities .container > h3 {
+  background-color: var(--misty-rose);
+  color: var(--orange-soda);
+  padding: 5px 15px;
+  border-radius: 20px;
+  width: fit-content;
+  margin: auto;
+}
+.Aminities .container > h1 {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  margin: 10px 0 30px;
+}
+.Aminities .container .all-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+.Aminities .container .all-cards .card {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 40px 20px;
+  background-color: white;
+  box-shadow: 0 0 10px #ddd;
+  border-radius: 15px;
+}
+.Aminities .container .all-cards .card .card-icon {
+  width: 120px;
+  height: 120px;
+  background-color: var(--misty-rose);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Aminities .container .all-cards .card .card-icon svg {
+  color: var(--orange-soda);
+  font-size: 60px;
+}
+.Aminities .container .all-cards .card .card-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+@media (max-width: 768px) {
+  .Aminities {
+    padding: 20px 10px;
+  }
+  .Aminities .container > h1 {
+    font-size: 30px;
+    margin-bottom: 15px;
+  }
+  .Aminities .container .all-cards {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+  }
+  .Aminities .container .all-cards .card .card-icon {
+    width: 60px;
+    height: 60px;
+  }
+  .Aminities .container .all-cards .card .card-icon svg {
+    font-size: 30px;
+  }
+  .Aminities .container .all-cards .card .card-title{
+    font-size: 14px;
+  }
+}

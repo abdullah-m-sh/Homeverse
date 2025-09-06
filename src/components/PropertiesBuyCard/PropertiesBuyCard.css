@@ -1,0 +1,73 @@
+.PropertiesBuyCard {
+  box-shadow: 0 0 10px #ddd;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.PropertiesBuyCard .card-image {
+  width: 100%;
+  overflow: hidden;
+}
+.PropertiesBuyCard .card-image img {
+  width: 100%;
+  transition: 0.3s;
+}
+.PropertiesBuyCard:hover .card-image img {
+  transform: scale(1.1);
+}
+.PropertiesBuyCard .card-text {
+  padding: 20px;
+}
+.PropertiesBuyCard .card-text .price {
+  color: var(--orange-soda);
+}
+.PropertiesBuyCard .card-text .price span {
+  font-size: 30px;
+  font-weight: 500;
+}
+.PropertiesBuyCard .card-text h2 {
+  font-size: 25px;
+  font-weight: 500;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.PropertiesBuyCard .card-text h2:hover {
+  color: var(--orange-soda);
+}
+.PropertiesBuyCard .card-text p {
+  color: var(--raisin-gray);
+  margin-top: 5px;
+}
+.PropertiesBuyCard .card-text ul {
+  display: flex;
+  align-items: center;
+  color: var(--raisin-gray);
+  margin-top: 10px;
+}
+.PropertiesBuyCard .card-text ul span:first-of-type {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.PropertiesBuyCard .card-text ul li {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.PropertiesBuyCard .card-text ul li span:first-of-type {
+  font-size: 18px;
+}
+.PropertiesBuyCard .card-text ul li:first-of-type {
+  padding-left: 0;
+}
+.PropertiesBuyCard .card-text ul li:not(:last-of-type) {
+  border-right: 1px solid var(--raisin-gray);
+}
+@media (max-width: 768px) {
+  .Properties {
+    padding: 20px 10px;
+  }
+  .Properties .container > h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+  }
+}

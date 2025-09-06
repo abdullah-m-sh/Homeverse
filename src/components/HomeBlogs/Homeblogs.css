@@ -1,0 +1,86 @@
+.Blogs {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 10px;
+}
+.Blogs .container > h3 {
+  background-color: var(--misty-rose);
+  color: var(--orange-soda);
+  padding: 5px 15px;
+  border-radius: 20px;
+  width: fit-content;
+  margin: auto;
+}
+.Blogs .container > h1 {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  margin: 10px 0 30px;
+}
+.Blogs .container .all-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+.Blogs .container .all-cards .card {
+  box-shadow: 0 0 10px #ddd;
+}
+.Blogs .container .all-cards .card .card-image {
+  width: 100%;
+}
+.Blogs .container .all-cards .card .card-image img {
+  width: 100%;
+}
+.Blogs .container .all-cards .card .card-text {
+  padding: 20px;
+}
+.Blogs .container .all-cards .card .card-text .admin-info {
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.Blogs .container .all-cards .card .card-text .admin-info .name {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--raisin-black-2);
+}
+.Blogs .container .all-cards .card .card-text h1.design-name {
+  font-size: 25px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.Blogs .container .all-cards .card .card-text h1.design-name:hover {
+  color: var(--orange-soda);
+}
+.Blogs .container .all-cards .card .card-text .admin-info .name svg {
+  color: var(--orange-soda);
+}
+.Blogs .container .all-cards .card .card-text .row-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+}
+.Blogs .container .all-cards .card .card-text .row-div .date {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.Blogs .container .all-cards .card .card-text .row-div .date svg {
+  color: var(--orange-soda);
+}
+.Blogs .container .all-cards .card .card-text .row-div a.read-more {
+  color: var(--raisin-black-2);
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.Blogs .container .all-cards .card .card-text .row-div a.read-more:hover {
+  color: var(--orange-soda);
+}
